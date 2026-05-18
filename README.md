@@ -1,2 +1,7 @@
-# demo-jose-chaves
-Demo web para Jose Chaves — diseñada por eterlab.
+# Jose Chaves
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
